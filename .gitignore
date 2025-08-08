@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code and PyCharm settings
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+!.env.example  # keep a safe example file for reference
+
+# Secret config files
+secrets.yaml
+secrets.json
+*.key
+*.pem
+
+# Ignore sensitive Docker configs
+docker-compose.override.yml
+docker-compose.secret.yml
+**/docker/.env
+**/docker/*.env
+docker-compose.yml
+
+# Ignore logs and dumps
+*.log
+*.sql
+*.sqlite3
+*.dump
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
